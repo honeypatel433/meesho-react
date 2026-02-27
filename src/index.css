@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.search-bar {
+  width: 370px;
+  padding: 7px;
+}
+
+.nav {
+  position: relative;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.nav::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -13px;
+  width: 0%;
+  height: 3px;
+  background: rgb(181, 50, 169);
+  transition: 0.3s;
+}
+
+.nav:hover::after {
+  width: 100%;
+}
+
+.shop-now-btn {
+  color: rgb(88, 10, 70);
+}
+
+@media (max-width:1024px) {
+  .nav {
+    font-size: 13px;
+  }
+
+  .banner-title {
+    margin-right: -50px;
+    text-align: center;
+  }
+
+}
+
+@media (max-width:768px) {
+  .nav {
+    font-size: 13px;
+  }
+
+  
+  h3{
+    font-size: 18px;
+    text-align: start;
+    margin-right: 17px;
+  }
+  .shop-now-btn{
+    margin-right: 18px;
+  }
+
+  
+ 
+
+}
